@@ -96,7 +96,7 @@ export function Hero() {
               </span>
               <span className="inline-flex items-center gap-2">
                 <Layers size={14} className="text-gold-400" />{' '}
-                {lang === 'fr' ? 'Plusieurs dizaines de M$ de portefeuille · 15 pays' : 'Tens of millions $ portfolio · 15 countries'}
+                {lang === 'fr' ? '200+ M$ de portefeuille · 15 pays' : 'US$200M+ portfolio · 15 countries'}
               </span>
             </div>
           </div>

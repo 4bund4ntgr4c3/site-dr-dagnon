@@ -28,6 +28,7 @@ export function About() {
             <Reveal delay={0.15}>
               <p className="mt-7 text-[15.5px] leading-relaxed text-ink/75">{t['about.p1']}</p>
               <p className="mt-5 text-[15.5px] leading-relaxed text-ink/75">{t['about.p2']}</p>
+              <p className="mt-5 text-[15.5px] leading-relaxed text-ink/75">{t['about.p3']}</p>
             </Reveal>
 
             <Reveal delay={0.25}>
