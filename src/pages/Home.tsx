@@ -42,6 +42,9 @@ export default function Home() {
         <Education />
       </Suspense>
       <Suspense fallback={<SectionFallback />}>
+        <Media />
+      </Suspense>
+      <Suspense fallback={<SectionFallback />}>
         <Publications />
       </Suspense>
       <Suspense fallback={<SectionFallback />}>
@@ -49,9 +52,6 @@ export default function Home() {
       </Suspense>
       <Suspense fallback={<SectionFallback />}>
         <PressQuotes />
-      </Suspense>
-      <Suspense fallback={<SectionFallback />}>
-        <Media />
       </Suspense>
       <section className="bg-pine-50 py-12 lg:py-16">
         <div className="mx-auto max-w-4xl px-5 lg:px-8">
