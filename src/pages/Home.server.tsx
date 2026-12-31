@@ -23,10 +23,10 @@ export default function HomeServer() {
       <Experience />
       <Achievements />
       <Education />
+      <Media />
       <Publications />
       <LatestTribune />
       <PressQuotes />
-      <Media />
       <section className="bg-pine-50 py-12 lg:py-16">
         <div className="mx-auto max-w-4xl px-5 lg:px-8">
           <PodcastSection />
