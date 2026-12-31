@@ -11,14 +11,12 @@ export interface StatItem {
 export const STATS: Record<Lang, StatItem[]> = {
   fr: [
     { value: 20, suffix: '+', label: "années d'expérience", detail: 'Programmes paludisme, VIH/SIDA, NTN et santé MNI à travers l’Afrique' },
-    { displayValue: 'Plusieurs dizaines de M$', label: 'de portefeuille géré', detail: 'Subventions et investissements supervisés à travers l’Afrique' },
-    { value: 1114, suffix: '', label: 'centres de santé couverts', detail: 'Complétude du système d’information : 35 % → 94 %' },
+    { displayValue: '200+ M$', label: 'de portefeuille géré', detail: 'Subventions et investissements supervisés à travers l’Afrique' },
     { value: 15, suffix: '+', label: 'pays d’intervention', detail: 'Programmes et investissements conduits à travers l’Afrique subsaharienne' },
   ],
   en: [
     { value: 20, suffix: '+', label: 'years of experience', detail: 'Malaria, HIV/AIDS, NTD and MNCH programs across Africa' },
-    { displayValue: 'Tens of millions $', label: 'in portfolio managed', detail: 'Grant portfolios and strategic investments across Africa' },
-    { value: 1114, suffix: '', label: 'health facilities covered', detail: 'Routine information system completeness: 35% → 94%' },
+    { displayValue: '200+ M$', label: 'in portfolio managed', detail: 'Grant portfolios and strategic investments across Africa' },
     { value: 15, suffix: '+', label: 'countries reached', detail: 'Programs and investments led across Sub-Saharan Africa' },
   ],
 };
